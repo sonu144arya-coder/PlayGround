@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#07141d" />
+  <title>Coastline '89 — Open City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Coastline open city game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">C<span>89</span></div><div><b>COASTLINE</b><small>OPEN CITY // SAN AMARO</small></div></div>
+      <div class="location"><span class="live-dot"></span><span id="district">VINEWOOD HILLS</span><i>•</i><span id="clock">18:42</span></div>
+      <button class="icon-button phone-trigger" id="phone-top" aria-label="Open phone">▯ <span>PHONE</span></button>
+    </header>
+    <section class="mission-card" id="mission-card">
+      <div class="mission-kicker"><span>▰</span> STORY // 01</div>
+      <div class="mission-title" id="mission-title">THE LONG WAY HOME</div>
+      <p id="mission-copy">Pick up the coast parcel, then bring it back to the hills.</p>
+      <div class="mission-progress"><div><span id="mission-label">COASTAL PICKUP</span><b id="mission-count">0 / 2</b></div><div class="progress-track"><i id="mission-bar"></i></div></div>
+      <div class="mission-reward"><span>✦</span> $<b id="cash">2,450</b><small>+ $500 on completion</small></div>
+    </section>
+    <aside class="minimap-card"><div class="map-head"><span>LOS SANTOS COUNTY</span><span class="map-zoom">N ↑</span></div><canvas id="minimap" width="190" height="142"></canvas><div class="map-foot"><span class="map-player-dot"></span> MICHAEL <span class="map-sep">/</span><span id="map-zone">HILLS</span></div></aside>
+    <div class="status-pills"><div class="status-pill"><span>◈</span> <b id="health">100</b><small>VITALS</small><i class="health-track"><em></em></i></div><div class="status-pill wanted"><span>✦</span> <b id="wanted">☆☆☆☆☆</b><small>HEAT</small></div></div>
+    <section class="bottom-left"><div class="weather"><span id="weather-icon">☀</span><div><b id="weather-label">CLEAR SKIES</b><small id="weather-sub">PACIFIC BREEZE · 24°</small></div></div><div class="controls-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span><kbd>SHIFT</kbd><span>SPRINT</span></div></section>
+    <section class="bottom-right">
+      <div class="weapon-card"><div class="weapon-icon" id="weapon-icon">⌁</div><div><b id="weapon-name">SIDEARM</b><small id="ammo">∞ &nbsp; / &nbsp; 12</small></div><kbd id="weapon-key">1</kbd></div>
+      <button class="round-button" id="phone-button" aria-label="Open phone"><span>▯</span><i></i></button>
+    </section>
+    <div class="interaction" id="interaction"><kbd>E</kbd><span id="interaction-label">ENTER VEHICLE</span></div>
+    <div class="toast" id="toast"></div>
+    <div class="crosshair" id="crosshair"><i></i><i></i><i></i><i></i></div>
+    <footer class="bottom-bar"><span>MICHAEL DE SANTA</span><span id="mode-label">ON FOOT <i>•</i> THIRD-PERSON</span><span>COAST FM <b>♫  89.4</b></span></footer>
+    <div class="overlay" id="overlay" aria-hidden="true"><div class="panel" id="panel"></div></div>
+    <div class="start-screen" id="start-screen"><div class="start-content"><div class="start-wordmark">COASTLINE <span>'89</span></div><div class="start-line"></div><p>A city with a life of its own.</p><div class="start-meta">SAN AMARO COUNTY &nbsp;·&nbsp; SUMMER 1989</div><button id="start-button">ENTER THE CITY <span>↗</span></button><small>WASD to move &nbsp;·&nbsp; E to interact &nbsp;·&nbsp; TAB for phone</small></div><div class="start-bottom"><span>AN OPEN-CITY STORY</span><span>01 / 04</span></div></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
